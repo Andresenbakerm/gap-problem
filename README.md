@@ -37,8 +37,8 @@ architecture does *not* solve.
 
 *The Gap Problem* — 8 chapters, ~80 pages, + this templates bundle.
 
-- Buy: **[Gumroad link — coming soon]**
-- Free sample: Chapter 1 as a standalone PDF (read the hook, then buy the book).
+* Buy: **[Gumroad link — coming soon]**
+* Free sample: [`sample/the-gap-problem-sample.pdf`](sample/the-gap-problem-sample.pdf) — Chapter 1 as a standalone PDF (read the hook, then buy the book).
 
 ## Honest limit
 
